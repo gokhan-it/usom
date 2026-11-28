@@ -104932,3 +104932,31 @@ requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetErro
 2026-11-28 17:01:09,905 - INFO - urls_UBL.txt dosyası yazıldı (0 entry)
 2026-11-28 17:01:09,905 - INFO - İşlem başarıyla tamamlandı!
 2026-11-28 17:01:09,905 - INFO - === İşlem Başarıyla Tamamlandı (14.6s) ===
+2026-11-28 18:00:52,314 - INFO - === USOM URL Processor Başlatılıyor ===
+2026-11-28 18:00:52,314 - INFO - USOM Processor başlatıldı
+2026-11-28 18:00:52,314 - INFO - USOM URL işleme başlatılıyor...
+2026-11-28 18:00:52,314 - INFO - USOM URL listesi çekiliyor... (Deneme 1/8)
+2026-11-28 18:01:22,500 - WARNING - Timeout hatası (Deneme 1)
+2026-11-28 18:01:22,500 - INFO - 1.0 saniye bekleniyor...
+2026-11-28 18:01:23,502 - INFO - USOM URL listesi çekiliyor... (Deneme 2/8)
+2026-11-28 18:01:54,497 - WARNING - Timeout hatası (Deneme 2)
+2026-11-28 18:01:54,497 - INFO - 2.0 saniye bekleniyor...
+2026-11-28 18:01:56,499 - INFO - USOM URL listesi çekiliyor... (Deneme 3/8)
+2026-11-28 18:02:27,495 - WARNING - Timeout hatası (Deneme 3)
+2026-11-28 18:02:27,495 - INFO - 4.0 saniye bekleniyor...
+2026-11-28 18:02:31,496 - INFO - USOM URL listesi çekiliyor... (Deneme 4/8)
+2026-11-28 18:03:02,502 - WARNING - Timeout hatası (Deneme 4)
+2026-11-28 18:03:02,502 - INFO - 8.0 saniye bekleniyor...
+2026-11-28 18:03:10,511 - INFO - USOM URL listesi çekiliyor... (Deneme 5/8)
+2026-11-28 18:03:41,496 - WARNING - Timeout hatası (Deneme 5)
+2026-11-28 18:03:41,496 - INFO - 16.0 saniye bekleniyor...
+2026-11-28 18:03:57,512 - INFO - USOM URL listesi çekiliyor... (Deneme 6/8)
+2026-11-28 18:04:28,501 - WARNING - Timeout hatası (Deneme 6)
+2026-11-28 18:04:28,502 - INFO - 32.0 saniye bekleniyor...
+2026-11-28 18:05:00,534 - INFO - USOM URL listesi çekiliyor... (Deneme 7/8)
+2026-11-28 18:05:31,501 - WARNING - Timeout hatası (Deneme 7)
+2026-11-28 18:05:31,502 - INFO - 64.0 saniye bekleniyor...
+2026-11-28 18:06:35,537 - INFO - USOM URL listesi çekiliyor... (Deneme 8/8)
+2026-11-28 18:07:06,498 - WARNING - Timeout hatası (Deneme 8)
+2026-11-28 18:07:06,498 - ERROR - URL listesi çekme başarısız
+2026-11-28 18:07:06,499 - ERROR - === İşlem Başarısız (374.2s) ===
