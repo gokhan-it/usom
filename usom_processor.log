@@ -105927,3 +105927,31 @@ requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetErro
 2026-11-30 12:07:14,972 - WARNING - Timeout hatası (Deneme 8)
 2026-11-30 12:07:14,972 - ERROR - URL listesi çekme başarısız
 2026-11-30 12:07:14,972 - ERROR - === İşlem Başarısız (374.3s) ===
+2026-11-30 13:00:58,717 - INFO - === USOM URL Processor Başlatılıyor ===
+2026-11-30 13:00:58,717 - INFO - USOM Processor başlatıldı
+2026-11-30 13:00:58,717 - INFO - USOM URL işleme başlatılıyor...
+2026-11-30 13:00:58,718 - INFO - USOM URL listesi çekiliyor... (Deneme 1/8)
+2026-11-30 13:01:28,761 - WARNING - Timeout hatası (Deneme 1)
+2026-11-30 13:01:28,762 - INFO - 1.0 saniye bekleniyor...
+2026-11-30 13:01:29,763 - INFO - USOM URL listesi çekiliyor... (Deneme 2/8)
+2026-11-30 13:02:00,770 - WARNING - Timeout hatası (Deneme 2)
+2026-11-30 13:02:00,770 - INFO - 2.0 saniye bekleniyor...
+2026-11-30 13:02:02,771 - INFO - USOM URL listesi çekiliyor... (Deneme 3/8)
+2026-11-30 13:02:33,773 - WARNING - Timeout hatası (Deneme 3)
+2026-11-30 13:02:33,773 - INFO - 4.0 saniye bekleniyor...
+2026-11-30 13:02:37,778 - INFO - USOM URL listesi çekiliyor... (Deneme 4/8)
+2026-11-30 13:03:08,774 - WARNING - Timeout hatası (Deneme 4)
+2026-11-30 13:03:08,774 - INFO - 8.0 saniye bekleniyor...
+2026-11-30 13:03:16,782 - INFO - USOM URL listesi çekiliyor... (Deneme 5/8)
+2026-11-30 13:03:47,763 - WARNING - Timeout hatası (Deneme 5)
+2026-11-30 13:03:47,763 - INFO - 16.0 saniye bekleniyor...
+2026-11-30 13:04:03,779 - INFO - USOM URL listesi çekiliyor... (Deneme 6/8)
+2026-11-30 13:04:34,773 - WARNING - Timeout hatası (Deneme 6)
+2026-11-30 13:04:34,773 - INFO - 32.0 saniye bekleniyor...
+2026-11-30 13:05:06,778 - INFO - USOM URL listesi çekiliyor... (Deneme 7/8)
+2026-11-30 13:05:37,772 - WARNING - Timeout hatası (Deneme 7)
+2026-11-30 13:05:37,772 - INFO - 64.0 saniye bekleniyor...
+2026-11-30 13:06:41,835 - INFO - USOM URL listesi çekiliyor... (Deneme 8/8)
+2026-11-30 13:07:12,767 - WARNING - Timeout hatası (Deneme 8)
+2026-11-30 13:07:12,767 - ERROR - URL listesi çekme başarısız
+2026-11-30 13:07:12,767 - ERROR - === İşlem Başarısız (374.0s) ===
