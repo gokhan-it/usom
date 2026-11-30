@@ -105668,3 +105668,33 @@ requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetErro
 2026-11-30 04:01:31,896 - INFO - urls_UBL.txt dosyası yazıldı (0 entry)
 2026-11-30 04:01:31,896 - INFO - İşlem başarıyla tamamlandı!
 2026-11-30 04:01:31,897 - INFO - === İşlem Başarıyla Tamamlandı (40.8s) ===
+2026-11-30 05:00:59,707 - INFO - === USOM URL Processor Başlatılıyor ===
+2026-11-30 05:00:59,707 - INFO - USOM Processor başlatıldı
+2026-11-30 05:00:59,707 - INFO - USOM URL işleme başlatılıyor...
+2026-11-30 05:00:59,708 - INFO - USOM URL listesi çekiliyor... (Deneme 1/8)
+2026-11-30 05:01:30,120 - WARNING - Timeout hatası (Deneme 1)
+2026-11-30 05:01:30,120 - INFO - 1.0 saniye bekleniyor...
+2026-11-30 05:01:31,121 - INFO - USOM URL listesi çekiliyor... (Deneme 2/8)
+2026-11-30 05:02:02,115 - WARNING - Timeout hatası (Deneme 2)
+2026-11-30 05:02:02,116 - INFO - 2.0 saniye bekleniyor...
+2026-11-30 05:02:04,118 - INFO - USOM URL listesi çekiliyor... (Deneme 3/8)
+2026-11-30 05:02:35,120 - WARNING - Timeout hatası (Deneme 3)
+2026-11-30 05:02:35,120 - INFO - 4.0 saniye bekleniyor...
+2026-11-30 05:02:39,124 - INFO - USOM URL listesi çekiliyor... (Deneme 4/8)
+2026-11-30 05:03:10,128 - WARNING - Timeout hatası (Deneme 4)
+2026-11-30 05:03:10,128 - INFO - 8.0 saniye bekleniyor...
+2026-11-30 05:03:18,136 - INFO - USOM URL listesi çekiliyor... (Deneme 5/8)
+2026-11-30 05:03:25,463 - INFO - URL listesi başarıyla çekildi (433 karakter)
+2026-11-30 05:03:25,464 - INFO - URL'ler kategorize ediliyor...
+2026-11-30 05:03:25,464 - INFO - Toplam 18 satır işleniyor...
+2026-11-30 05:03:25,525 - INFO - ips: 0 entry
+2026-11-30 05:03:25,525 - INFO - urls: 18 entry
+2026-11-30 05:03:25,525 - INFO - domains_pihole: 0 entry
+2026-11-30 05:03:25,525 - INFO - domains_adblock: 0 entry
+2026-11-30 05:03:25,525 - INFO - Çıktı dosyaları yazılıyor...
+2026-11-30 05:03:25,525 - INFO - ips.txt dosyası yazıldı (0 entry)
+2026-11-30 05:03:25,526 - INFO - urls.txt dosyası yazıldı (18 entry)
+2026-11-30 05:03:25,526 - INFO - urls_pihole.txt dosyası yazıldı (0 entry)
+2026-11-30 05:03:25,526 - INFO - urls_UBL.txt dosyası yazıldı (0 entry)
+2026-11-30 05:03:25,526 - INFO - İşlem başarıyla tamamlandı!
+2026-11-30 05:03:25,526 - INFO - === İşlem Başarıyla Tamamlandı (145.8s) ===
