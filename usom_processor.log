@@ -105698,3 +105698,36 @@ requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetErro
 2026-11-30 05:03:25,526 - INFO - urls_UBL.txt dosyası yazıldı (0 entry)
 2026-11-30 05:03:25,526 - INFO - İşlem başarıyla tamamlandı!
 2026-11-30 05:03:25,526 - INFO - === İşlem Başarıyla Tamamlandı (145.8s) ===
+2026-11-30 06:00:55,480 - INFO - === USOM URL Processor Başlatılıyor ===
+2026-11-30 06:00:55,480 - INFO - USOM Processor başlatıldı
+2026-11-30 06:00:55,480 - INFO - USOM URL işleme başlatılıyor...
+2026-11-30 06:00:55,481 - INFO - USOM URL listesi çekiliyor... (Deneme 1/8)
+2026-11-30 06:01:26,463 - WARNING - Timeout hatası (Deneme 1)
+2026-11-30 06:01:26,463 - INFO - 1.0 saniye bekleniyor...
+2026-11-30 06:01:27,464 - INFO - USOM URL listesi çekiliyor... (Deneme 2/8)
+2026-11-30 06:01:44,106 - WARNING - Client hatası: Cannot connect to host siberguvenlik.gov.tr:443 ssl:default [Connect call failed ('88.255.216.1', 443)] (Deneme 2)
+2026-11-30 06:01:44,107 - INFO - 2.0 saniye bekleniyor...
+2026-11-30 06:01:46,109 - INFO - USOM URL listesi çekiliyor... (Deneme 3/8)
+2026-11-30 06:02:16,455 - WARNING - Timeout hatası (Deneme 3)
+2026-11-30 06:02:16,455 - INFO - 4.0 saniye bekleniyor...
+2026-11-30 06:02:20,459 - INFO - USOM URL listesi çekiliyor... (Deneme 4/8)
+2026-11-30 06:02:51,463 - WARNING - Timeout hatası (Deneme 4)
+2026-11-30 06:02:51,463 - INFO - 8.0 saniye bekleniyor...
+2026-11-30 06:02:59,471 - INFO - USOM URL listesi çekiliyor... (Deneme 5/8)
+2026-11-30 06:03:30,464 - WARNING - Timeout hatası (Deneme 5)
+2026-11-30 06:03:30,464 - INFO - 16.0 saniye bekleniyor...
+2026-11-30 06:03:46,480 - INFO - USOM URL listesi çekiliyor... (Deneme 6/8)
+2026-11-30 06:03:49,691 - INFO - URL listesi başarıyla çekildi (433 karakter)
+2026-11-30 06:03:49,691 - INFO - URL'ler kategorize ediliyor...
+2026-11-30 06:03:49,691 - INFO - Toplam 18 satır işleniyor...
+2026-11-30 06:03:49,760 - INFO - ips: 0 entry
+2026-11-30 06:03:49,760 - INFO - urls: 18 entry
+2026-11-30 06:03:49,760 - INFO - domains_pihole: 0 entry
+2026-11-30 06:03:49,760 - INFO - domains_adblock: 0 entry
+2026-11-30 06:03:49,760 - INFO - Çıktı dosyaları yazılıyor...
+2026-11-30 06:03:49,761 - INFO - ips.txt dosyası yazıldı (0 entry)
+2026-11-30 06:03:49,761 - INFO - urls.txt dosyası yazıldı (18 entry)
+2026-11-30 06:03:49,761 - INFO - urls_pihole.txt dosyası yazıldı (0 entry)
+2026-11-30 06:03:49,762 - INFO - urls_UBL.txt dosyası yazıldı (0 entry)
+2026-11-30 06:03:49,762 - INFO - İşlem başarıyla tamamlandı!
+2026-11-30 06:03:49,762 - INFO - === İşlem Başarıyla Tamamlandı (174.3s) ===
