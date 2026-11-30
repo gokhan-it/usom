@@ -105871,3 +105871,31 @@ requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetErro
 2026-11-30 11:06:55,572 - WARNING - Client hatası: Cannot connect to host siberguvenlik.gov.tr:443 ssl:default [Connect call failed ('88.255.216.1', 443)] (Deneme 8)
 2026-11-30 11:06:55,572 - ERROR - URL listesi çekme başarısız
 2026-11-30 11:06:55,572 - ERROR - === İşlem Başarısız (350.5s) ===
+2026-11-30 11:43:04,833 - INFO - === USOM URL Processor Başlatılıyor ===
+2026-11-30 11:43:04,833 - INFO - USOM Processor başlatıldı
+2026-11-30 11:43:04,834 - INFO - USOM URL işleme başlatılıyor...
+2026-11-30 11:43:04,834 - INFO - USOM URL listesi çekiliyor... (Deneme 1/8)
+2026-11-30 11:43:34,877 - WARNING - Timeout hatası (Deneme 1)
+2026-11-30 11:43:34,877 - INFO - 1.0 saniye bekleniyor...
+2026-11-30 11:43:35,878 - INFO - USOM URL listesi çekiliyor... (Deneme 2/8)
+2026-11-30 11:44:06,872 - WARNING - Timeout hatası (Deneme 2)
+2026-11-30 11:44:06,872 - INFO - 2.0 saniye bekleniyor...
+2026-11-30 11:44:08,874 - INFO - USOM URL listesi çekiliyor... (Deneme 3/8)
+2026-11-30 11:44:39,873 - WARNING - Timeout hatası (Deneme 3)
+2026-11-30 11:44:39,873 - INFO - 4.0 saniye bekleniyor...
+2026-11-30 11:44:43,878 - INFO - USOM URL listesi çekiliyor... (Deneme 4/8)
+2026-11-30 11:45:14,878 - WARNING - Timeout hatası (Deneme 4)
+2026-11-30 11:45:14,878 - INFO - 8.0 saniye bekleniyor...
+2026-11-30 11:45:22,886 - INFO - USOM URL listesi çekiliyor... (Deneme 5/8)
+2026-11-30 11:45:53,876 - WARNING - Timeout hatası (Deneme 5)
+2026-11-30 11:45:53,876 - INFO - 16.0 saniye bekleniyor...
+2026-11-30 11:46:09,880 - INFO - USOM URL listesi çekiliyor... (Deneme 6/8)
+2026-11-30 11:46:40,872 - WARNING - Timeout hatası (Deneme 6)
+2026-11-30 11:46:40,872 - INFO - 32.0 saniye bekleniyor...
+2026-11-30 11:47:12,904 - INFO - USOM URL listesi çekiliyor... (Deneme 7/8)
+2026-11-30 11:47:43,879 - WARNING - Timeout hatası (Deneme 7)
+2026-11-30 11:47:43,879 - INFO - 64.0 saniye bekleniyor...
+2026-11-30 11:48:47,937 - INFO - USOM URL listesi çekiliyor... (Deneme 8/8)
+2026-11-30 11:49:18,868 - WARNING - Timeout hatası (Deneme 8)
+2026-11-30 11:49:18,869 - ERROR - URL listesi çekme başarısız
+2026-11-30 11:49:18,869 - ERROR - === İşlem Başarısız (374.0s) ===
