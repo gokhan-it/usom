@@ -105983,3 +105983,31 @@ requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetErro
 2026-11-30 14:07:11,574 - WARNING - Timeout hatası (Deneme 8)
 2026-11-30 14:07:11,574 - ERROR - URL listesi çekme başarısız
 2026-11-30 14:07:11,575 - ERROR - === İşlem Başarısız (374.4s) ===
+2026-11-30 15:00:58,954 - INFO - === USOM URL Processor Başlatılıyor ===
+2026-11-30 15:00:58,954 - INFO - USOM Processor başlatıldı
+2026-11-30 15:00:58,954 - INFO - USOM URL işleme başlatılıyor...
+2026-11-30 15:00:58,954 - INFO - USOM URL listesi çekiliyor... (Deneme 1/8)
+2026-11-30 15:01:24,763 - WARNING - Client hatası: Cannot connect to host siberguvenlik.gov.tr:443 ssl:default [Connect call failed ('88.255.216.1', 443)] (Deneme 1)
+2026-11-30 15:01:24,763 - INFO - 1.0 saniye bekleniyor...
+2026-11-30 15:01:25,764 - INFO - USOM URL listesi çekiliyor... (Deneme 2/8)
+2026-11-30 15:01:56,620 - WARNING - Timeout hatası (Deneme 2)
+2026-11-30 15:01:56,620 - INFO - 2.0 saniye bekleniyor...
+2026-11-30 15:01:58,623 - INFO - USOM URL listesi çekiliyor... (Deneme 3/8)
+2026-11-30 15:02:01,388 - WARNING - Client hatası: Cannot connect to host siberguvenlik.gov.tr:443 ssl:default [Connection reset by peer] (Deneme 3)
+2026-11-30 15:02:01,388 - INFO - 4.0 saniye bekleniyor...
+2026-11-30 15:02:05,392 - INFO - USOM URL listesi çekiliyor... (Deneme 4/8)
+2026-11-30 15:02:35,609 - WARNING - Timeout hatası (Deneme 4)
+2026-11-30 15:02:35,609 - INFO - 8.0 saniye bekleniyor...
+2026-11-30 15:02:43,617 - INFO - USOM URL listesi çekiliyor... (Deneme 5/8)
+2026-11-30 15:03:14,618 - WARNING - Timeout hatası (Deneme 5)
+2026-11-30 15:03:14,618 - INFO - 16.0 saniye bekleniyor...
+2026-11-30 15:03:30,633 - INFO - USOM URL listesi çekiliyor... (Deneme 6/8)
+2026-11-30 15:04:01,609 - WARNING - Timeout hatası (Deneme 6)
+2026-11-30 15:04:01,609 - INFO - 32.0 saniye bekleniyor...
+2026-11-30 15:04:33,641 - INFO - USOM URL listesi çekiliyor... (Deneme 7/8)
+2026-11-30 15:05:04,619 - WARNING - Timeout hatası (Deneme 7)
+2026-11-30 15:05:04,619 - INFO - 64.0 saniye bekleniyor...
+2026-11-30 15:06:08,673 - INFO - USOM URL listesi çekiliyor... (Deneme 8/8)
+2026-11-30 15:06:39,605 - WARNING - Timeout hatası (Deneme 8)
+2026-11-30 15:06:39,605 - ERROR - URL listesi çekme başarısız
+2026-11-30 15:06:39,605 - ERROR - === İşlem Başarısız (340.7s) ===
