@@ -106347,3 +106347,31 @@ requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetErro
 2026-12-01 02:24:40,102 - WARNING - Timeout hatası (Deneme 8)
 2026-12-01 02:24:40,102 - ERROR - URL listesi çekme başarısız
 2026-12-01 02:24:40,103 - ERROR - === İşlem Başarısız (374.6s) ===
+2026-12-01 03:00:59,000 - INFO - === USOM URL Processor Başlatılıyor ===
+2026-12-01 03:00:59,000 - INFO - USOM Processor başlatıldı
+2026-12-01 03:00:59,000 - INFO - USOM URL işleme başlatılıyor...
+2026-12-01 03:00:59,000 - INFO - USOM URL listesi çekiliyor... (Deneme 1/8)
+2026-12-01 03:01:15,924 - WARNING - Client hatası: Cannot connect to host siberguvenlik.gov.tr:443 ssl:default [Connect call failed ('88.255.216.1', 443)] (Deneme 1)
+2026-12-01 03:01:15,924 - INFO - 1.0 saniye bekleniyor...
+2026-12-01 03:01:16,925 - INFO - USOM URL listesi çekiliyor... (Deneme 2/8)
+2026-12-01 03:01:47,532 - WARNING - Timeout hatası (Deneme 2)
+2026-12-01 03:01:47,532 - INFO - 2.0 saniye bekleniyor...
+2026-12-01 03:01:49,534 - INFO - USOM URL listesi çekiliyor... (Deneme 3/8)
+2026-12-01 03:02:20,533 - WARNING - Timeout hatası (Deneme 3)
+2026-12-01 03:02:20,534 - INFO - 4.0 saniye bekleniyor...
+2026-12-01 03:02:24,538 - INFO - USOM URL listesi çekiliyor... (Deneme 4/8)
+2026-12-01 03:02:55,531 - WARNING - Timeout hatası (Deneme 4)
+2026-12-01 03:02:55,532 - INFO - 8.0 saniye bekleniyor...
+2026-12-01 03:03:03,539 - INFO - USOM URL listesi çekiliyor... (Deneme 5/8)
+2026-12-01 03:03:34,532 - WARNING - Timeout hatası (Deneme 5)
+2026-12-01 03:03:34,532 - INFO - 16.0 saniye bekleniyor...
+2026-12-01 03:03:50,546 - INFO - USOM URL listesi çekiliyor... (Deneme 6/8)
+2026-12-01 03:04:21,533 - WARNING - Timeout hatası (Deneme 6)
+2026-12-01 03:04:21,533 - INFO - 32.0 saniye bekleniyor...
+2026-12-01 03:04:53,565 - INFO - USOM URL listesi çekiliyor... (Deneme 7/8)
+2026-12-01 03:05:24,521 - WARNING - Timeout hatası (Deneme 7)
+2026-12-01 03:05:24,521 - INFO - 64.0 saniye bekleniyor...
+2026-12-01 03:06:28,538 - INFO - USOM URL listesi çekiliyor... (Deneme 8/8)
+2026-12-01 03:06:45,724 - WARNING - Client hatası: Cannot connect to host siberguvenlik.gov.tr:443 ssl:default [Connect call failed ('88.255.216.1', 443)] (Deneme 8)
+2026-12-01 03:06:45,724 - ERROR - URL listesi çekme başarısız
+2026-12-01 03:06:45,724 - ERROR - === İşlem Başarısız (346.7s) ===
