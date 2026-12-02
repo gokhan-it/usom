@@ -1,5 +1,5 @@
 # USOM Zararlı URL Listesi
-# Son Güncelleme: 2026-12-02 16:01:01 UTC
+# Son Güncelleme: 2026-12-02 16:50:11 UTC
 # Toplam: 18 URL
 
 http:///>
