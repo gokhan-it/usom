@@ -113629,3 +113629,21 @@ requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetErro
 2026-12-16 03:00:44,393 - INFO - urls_UBL.txt dosyası yazıldı (0 entry)
 2026-12-16 03:00:44,393 - INFO - İşlem başarıyla tamamlandı!
 2026-12-16 03:00:44,394 - INFO - === İşlem Başarıyla Tamamlandı (3.4s) ===
+2026-12-16 04:00:36,600 - INFO - === USOM URL Processor Başlatılıyor ===
+2026-12-16 04:00:36,600 - INFO - USOM Processor başlatıldı
+2026-12-16 04:00:36,600 - INFO - USOM URL işleme başlatılıyor...
+2026-12-16 04:00:36,600 - INFO - USOM URL listesi çekiliyor... (Deneme 1/8)
+2026-12-16 04:00:40,263 - INFO - URL listesi başarıyla çekildi (433 karakter)
+2026-12-16 04:00:40,263 - INFO - URL'ler kategorize ediliyor...
+2026-12-16 04:00:40,263 - INFO - Toplam 18 satır işleniyor...
+2026-12-16 04:00:40,435 - INFO - ips: 0 entry
+2026-12-16 04:00:40,436 - INFO - urls: 18 entry
+2026-12-16 04:00:40,436 - INFO - domains_pihole: 0 entry
+2026-12-16 04:00:40,436 - INFO - domains_adblock: 0 entry
+2026-12-16 04:00:40,436 - INFO - Çıktı dosyaları yazılıyor...
+2026-12-16 04:00:40,436 - INFO - ips.txt dosyası yazıldı (0 entry)
+2026-12-16 04:00:40,436 - INFO - urls.txt dosyası yazıldı (18 entry)
+2026-12-16 04:00:40,436 - INFO - urls_pihole.txt dosyası yazıldı (0 entry)
+2026-12-16 04:00:40,436 - INFO - urls_UBL.txt dosyası yazıldı (0 entry)
+2026-12-16 04:00:40,436 - INFO - İşlem başarıyla tamamlandı!
+2026-12-16 04:00:40,437 - INFO - === İşlem Başarıyla Tamamlandı (3.8s) ===
