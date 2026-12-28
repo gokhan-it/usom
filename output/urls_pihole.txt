@@ -1,4 +1,4 @@
 # USOM Zararlı Domain Listesi (Pi-hole Format)
-# Son Güncelleme: 2026-12-28 19:14:14 UTC
+# Son Güncelleme: 2026-12-28 20:01:01 UTC
 # Toplam: 0 Domain
 
