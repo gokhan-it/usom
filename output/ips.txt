@@ -1,4 +1,4 @@
 # USOM Zararlı IP Listesi
-# Son Güncelleme: 2027-01-02 05:00:40 UTC
+# Son Güncelleme: 2027-01-02 06:00:36 UTC
 # Toplam: 0 IP
 
